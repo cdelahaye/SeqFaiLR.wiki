@@ -15,3 +15,5 @@ Welcome to the SeqFaiLR wiki!
 2.1. [Note on basecalling](https://github.com/cdelahaye/SeqFaiLR/wiki/2.1.-Note-on-basecalling)  
 2.2. [Read alignment and associated analyses](https://github.com/cdelahaye/SeqFaiLR/wiki/2.2.-Read-alignment-and-associated-analyses)  
 2.3. [Read quality and associated analyses](https://github.com/cdelahaye/SeqFaiLR/wiki/2.3.-Read-quality-and-associated-analyses)
+2.4. [GC content analyses](https://github.com/cdelahaye/SeqFaiLR/wiki/2.4.-GC-content-analyses)
+2.5. [Low complexity sequences analyses](https://github.com/cdelahaye/SeqFaiLR/wiki/2.5.-Low-complexity-sequences-analyses)
