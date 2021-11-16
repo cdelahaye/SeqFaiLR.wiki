@@ -1,4 +1,4 @@
-# SeqFaiLR
+
 *Tools To Analyse Long Reads Sequencing Error Profile*
 
 
