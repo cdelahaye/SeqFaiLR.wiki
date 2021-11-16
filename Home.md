@@ -6,7 +6,7 @@ Welcome to the SeqFaiLR wiki!
 ### Quick start: a short explanation of how SeqFaiLR works
 1.1. [Before you start](https://github.com/cdelahaye/SeqFaiLR/wiki/1.1.--Before-you-start)  
 1.2. [Initializing](https://github.com/cdelahaye/SeqFaiLR/wiki/1.2.-Initializing)  
-1.3. [Aligning reads](https://github.com/cdelahaye/SeqFaiLR/wiki/1.3.-Aligning-reads')  
+1.3. [Aligning reads](https://github.com/cdelahaye/SeqFaiLR/wiki/1.3.-Aligning-reads)  
 1.4. [Quality analysis](https://github.com/cdelahaye/SeqFaiLR/wiki/1.4.-Quality-analysis)  
 1.5. [GC bias analysis](https://github.com/cdelahaye/SeqFaiLR/wiki/1.5.-GC-bias-analysis)  
 1.6. [Low complexity sequences](https://github.com/cdelahaye/SeqFaiLR/wiki/1.6.-Analysis-of-low-complexity-sequences)  
