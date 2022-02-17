@@ -1,3 +1,5 @@
+**Not up to date, please refer to the gitbook (I will update this wiki soon)**
+
 Welcome to the SeqFaiLR wiki!
 
 ### Overview
